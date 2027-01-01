@@ -1,0 +1,17 @@
+{
+  "name": "steam-wishlist-net-roi",
+  "version": "1.0.0",
+  "description": "Zero-dependency JS/TS formula estimating Steam wishlist Week-1/Year-1 net revenue and indie game launch ad break-even ROI.",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://play.shouyou.me/tools/steam-wishlist-roi/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/steam-wishlist-net-roi.git"
+  }
+}
