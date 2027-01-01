@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xiaomo945.github.io/steam-wishlist-net-roi/sitemap.xml
